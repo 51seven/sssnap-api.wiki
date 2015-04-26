@@ -14,14 +14,13 @@ The `code` key represents the HTTP-Statuscodes as defined in [RFC-2616]
 {
 	"status": "error",
 	"error": "ERROR_CONSTANT",
-	"error_message": "Human readable message",
+	"message": "Human readable message",
 	"code": HTTP-Statuscode
 {
 ```
 
 #### Possible ERRORS
 ```
-  NO_CONTENT: 204
   BAD_REQUEST: 400
   UNAUTHORIZED: 401
   INVALID_ACCESS_TOKEN: 401
