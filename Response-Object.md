@@ -14,8 +14,7 @@ The `code` key represents the HTTP-Statuscodes as defined in [RFC-2616]
 {
 	"status": "error",
 	"error": "ERROR_CONSTANT",
-	"message": "Human readable message",
-	"code": HTTP-Statuscode
+	"message": "Human readable message"
 {
 ```
 
